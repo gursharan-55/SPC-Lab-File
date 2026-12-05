@@ -1,0 +1,10 @@
+Experiment 4: User Input of Name, Age & Marks in Three Subjects (Formatted Output) 
+
+Aim: 
+To write a C program that reads a student's name, age, and marks in three subjects from the user and 
+prints them in a formatted layout.
+ 
+Theory: 
+The scanf() function reads formatted input from the keyboard using format specifiers (%s or % [^\n] 
+for strings, %d for integers, %f for floating-point values) and the address-of operator (&). The printf() function 
+outputs formatted text using precision specifiers like %.1f and escape sequences like \n. 

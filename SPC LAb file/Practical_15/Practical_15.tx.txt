@@ -1,0 +1,10 @@
+Experiment 15: Switch-Case — (i) Vowel or Consonant & (ii) Positive, Negative or Zero 
+
+Aim: 
+To write C programs using the switch-case statement to check (i) whether an input alphabet is a vowel or 
+consonant, and (ii) whether a number is positive, negative, or zero. 
+
+Theory: 
+In a switch block, multiple case labels can be stacked together to share the same code block —ideal 
+for matching all uppercase and lowercase vowels. For sign checking, the relational expression (num > 0) - (num 
+< 0) evaluates cleanly to 1 (positive), -1 (negative), or 0 (zero).

@@ -1,0 +1,11 @@
+Experiment 22: 1D Array (Marks Total, Average, Highest/Lowest) & 2D Array (Matrix 
+Addition) 
+
+Aim: 
+To store student marks in a 1D array to compute total, average, highest, and lowest marks, and to 
+implement 2D array matrix addition. 
+
+Theory: 
+An array is a contiguous collection of homogeneous elements accessed via zerobased indices. A 1D 
+array is traversed with a single loop to aggregate sums and extrema. A 2D array represents a matrix of rows 
+and columns; matrix addition adds corresponding elements A[i][j] + B[i][j] using nested loops. 

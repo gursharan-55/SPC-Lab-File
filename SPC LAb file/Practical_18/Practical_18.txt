@@ -1,0 +1,11 @@
+Experiment 18: (a) First 10 Fibonacci Numbers, (b) Sum of Even Numbers Till N, (c) 
+break/continue/goto 
+
+Aim:
+ To write C programs that (a) print the first 10 Fibonacci numbers, (b) compute the sum of even numbers 
+up to N, and (c) demonstrate jump statements (break, continue, goto) inside a loop. 
+
+Theory:
+ Jump statements alter normal sequential loop execution. continue skips the remaining body of the 
+current iteration and jumps to the next iteration; break immediately exits the enclosing loop; and goto 
+transfers control unconditionally to a labeled statement within the same function.

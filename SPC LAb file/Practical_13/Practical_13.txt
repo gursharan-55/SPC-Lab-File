@@ -1,0 +1,9 @@
+Experiment 13: Count Digits in a Number and Print Its Reverse 
+
+Aim: 
+To write a C program that counts the total number of digits in an integer and prints the reversed number. 
+
+Theory: 
+Digit extraction uses the modulus operator (temp % 10) to isolate the rightmost digit and integer 
+division (temp /= 10) to remove it. In each iteration of the while loop, the reversed number is built via rev = 
+rev * 10 + digit while incrementing the digit counter.

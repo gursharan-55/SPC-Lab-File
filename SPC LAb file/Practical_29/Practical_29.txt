@@ -1,0 +1,10 @@
+Experiment 29: Store Five Employees Using Array of Structure & Array Within Structure
+ 
+Aim: 
+To implement a C program that stores and displays information of five employees using both an array of 
+structures and arrays within a structure.
+ 
+Theory: 
+C structures can contain arrays as members—known as an array within a structure (e.g., char 
+name[25] and float sal[3]). Combining this with an array of structures (struct Employee e[5]) enables 
+structured storage of multi-field records for multiple employees.

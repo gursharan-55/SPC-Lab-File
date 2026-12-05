@@ -1,0 +1,9 @@
+Experiment 27: Add Two Distances in Feet & Inches Using Structures 
+
+Aim: 
+To create a C program using structures to add two distances measured in feet and inches. 
+
+Theory:
+ A Distance structure encapsulates feet (int) and inch (float) together. After adding the respective feet 
+and inch members of both distances, unit conversion is applied: whenever total inches reach or exceed 12.0, 
+12.0 is subtracted from inches and 1 is added to feet. 

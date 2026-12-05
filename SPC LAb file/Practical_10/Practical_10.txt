@@ -1,0 +1,10 @@
+Experiment 10: Grade Calculation (if-else / elseif Ladder) & Remarks (switchcase) 
+
+Aim:
+ To calculate student grades from marks using an if-else / else-if ladder and display corresponding remarks 
+using a switch-case statement.
+ 
+Theory: 
+An else-if ladder evaluates multiple range-based conditions sequentially from top to bottom and 
+executes the first matching branch. A switch-case statement performs multiway branching against discrete 
+constant values (like grade characters), using break to prevent fall-through to subsequent cases. 

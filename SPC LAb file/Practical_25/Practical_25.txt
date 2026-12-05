@@ -1,0 +1,9 @@
+Experiment 25: Find Transpose of a Matrix Using Arrays 
+
+Aim: 
+To write a C program using 2D arrays to compute and display the transpose of a given matrix. 
+
+Theory:
+
+ The transpose of a matrix M of order r × c is a matrix T of order c × r obtained by interchanging its 
+rows and columns. In C, this is achieved by traversing every element of M and assigning T[j][i] = M[i][j].

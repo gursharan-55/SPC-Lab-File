@@ -1,0 +1,9 @@
+Experiment 12: Check Whether a Number is Armstrong or Not Using for Loop 
+
+Aim: 
+To write a C program using a for loop to check whether a given integer is an Armstrong number. 
+
+Theory:
+ An n-digit number is an Armstrong number if the sum of its digits each raised to the power n equals 
+the original number (e.g., 153 = 13 + 53 + 33). Two for loops are used: the first counts total digits by dividing by 
+10, and the second extracts each digit with % 10 and accumulates pow(digit, digits). 

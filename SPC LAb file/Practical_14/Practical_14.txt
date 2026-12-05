@@ -1,0 +1,10 @@
+Experiment 14: Generate the Fibonacci Series 
+
+Aim: 
+To implement a C program that generates and displays the Fibonacci series up to a userspecified number 
+of terms. 
+
+Theory:
+ The Fibonacci sequence starts with 0 and 1, and every subsequent term is the sum of the preceding 
+two terms (0, 1, 1, 2, 3, 5, 8, ...). Using an iterative for loop, two variables a and b track consecutive terms and 
+update each step via next = a + b.

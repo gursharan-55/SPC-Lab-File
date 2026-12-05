@@ -1,0 +1,11 @@
+Experiment 30: Menu-Driven Program for InBuilt String Functions (strlen, strcat, strcpy, 
+strcmp, strrev) 
+
+Aim:
+ To write a menu-driven C program demonstrating standard string library functions: strlen, strcpy, strcat, 
+strcmp, and strrev. 
+
+Theory:
+ Strings in C are null-terminated character arrays (\0). The <string.h> header provides built-in 
+functions: strlen() returns string length, strcpy() copies one string to another, strcat() concatenates two 
+strings, strcmp() compares strings lexicographically, and strrev() reverses a string in place. 

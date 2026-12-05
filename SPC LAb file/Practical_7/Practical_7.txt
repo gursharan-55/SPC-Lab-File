@@ -1,0 +1,12 @@
+Experiment 7: Arithmetic, Relational, Logical, Assignment, Increment/Decrement & Bitwise 
+Operators 
+
+Aim:
+ To implement a C program that demonstrates arithmetic, relational, logical, assignment, 
+increment/decrement, and bitwise operators. 
+
+Theory:
+ Operators perform computations on operands. Arithmetic operators (+ - * / %) handle math; 
+relational (> ==) compare values returning 1 or 0; logical (&& || !) combine conditions; assignment (= +=) 
+stores values; increment/decrement (++ --) adds or subtracts 1; and bitwise (& | ^ <<) manipulates individual 
+binary bits.

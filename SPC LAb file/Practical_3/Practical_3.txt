@@ -1,0 +1,11 @@
+Experiment 3: Macros, Preprocessor Directives (#define, #include) & Effect of Comments 
+
+Aim:
+ To write a C program demonstrating macros and preprocessor directives (#define and #include <stdio.h>) 
+along with the effect of comments. 
+
+Theory:
+ Preprocessor directives are instructions processed before actual compilation begins. #include 
+<stdio.h> inserts standard input/output function declarations, while #define creates symbolic constants and 
+function-like macros that perform direct text substitution. Commenting out a statement disables its execution 
+without deleting it from the source file.S

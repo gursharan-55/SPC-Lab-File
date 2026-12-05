@@ -1,0 +1,11 @@
+Experiment 9: Evaluate Equations — (i) V = u + at, (ii) S = ut + 1/2at2, (iii) T = 2*a + √b + 9c, 
+(iv) H = √(b2 + p2) 
+
+Aim: 
+To write a C program to evaluate the four mathematical equations using arithmetic operators and the 
+<math.h> library. 
+
+Theory: 
+Algebraic expressions must be translated into valid C syntax using explicit multiplication (*) and 
+standard library functions from <math.h>. The sqrt() function computes the square root of a double value, and 
+operator precedence ensures multiplication is evaluated before addition. 

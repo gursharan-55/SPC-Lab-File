@@ -1,0 +1,11 @@
+Experiment 5: Variables (int, float, char), Constants, Naming Conventions & Scope 
+
+Aim:
+ To declare and print variables of different data types (int, float, char) and constants, and to experiment 
+with identifier naming conventions and variable scope.
+ 
+Theory:
+ Variables are named memory locations whose values can change during execution, whereas constants 
+declared with the const keyword cannot be modified. Identifier names must begin with a letter or underscore 
+and cannot use reserved keywords. Scope determines where a variable is accessible: global (entire file), local 
+(within a function), and block (within { }). 

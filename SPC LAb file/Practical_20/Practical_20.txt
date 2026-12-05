@@ -1,0 +1,11 @@
+Experiment 20: User-Defined Functions — (a) Factorial, (b) Prime Check, (c) Swapping Two 
+Numbers 
+
+Aim: 
+To implement user-defined functions for (a) calculating factorial, (b) checking whether a number is prime, 
+and (c) swapping two numbers. 
+
+Theory:
+ User-defined functions break complex logic into self-contained blocks. Functions like factorial() and 
+checkPrime() use call by value and return a computed result. To modify original caller variables— as required 
+in swap()—call by reference is used by passing variable addresses (&) to pointer parameters (*). 

@@ -1,0 +1,9 @@
+Experiment 16: Print Star Triangle Patterns (a) Left-Aligned & (b) Right-Aligned 
+
+Aim:
+ To write a C program using nested for loops to print left-aligned and right-aligned star triangle patterns. 
+
+Theory:
+ Pattern printing relies on nested loops where the outer loop controls the row number (i from 1 to n) 
+and inner loops control the columns. For a left-aligned triangle, row i prints i stars; for a rightaligned triangle, 
+an extra inner loop prints n - i leading spaces before printing i stars. 

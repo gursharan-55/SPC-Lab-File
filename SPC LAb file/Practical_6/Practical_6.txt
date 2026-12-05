@@ -1,0 +1,10 @@
+Experiment 6: Data Types, Type Modifiers, sizeof() & Sample Arithmetic 
+
+Aim: 
+To demonstrate C data types and type modifiers, display their memory sizes using sizeof(), and perform 
+sample arithmetic operations. 
+
+Theory:
+ C provides primary data types (char, int, float, double) whose storage size and value range can be 
+altered using type modifiers (short, long, signed, unsigned). The compiletime unary operator sizeof() returns 
+the exact memory occupied by a data type or variable in bytes.

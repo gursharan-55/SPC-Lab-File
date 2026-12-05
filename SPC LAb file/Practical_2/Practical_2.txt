@@ -1,0 +1,11 @@
+Experiment 2: Print "Hello, C!" with Comments, main() Function & Basic Syntax 
+
+Aim: 
+To write, compile, and run a simple C program that prints "Hello, C!" on the screen using comments, the 
+main() function, and basic C syntax. 
+
+Theory:
+ Every C program begins execution from the main() function. Comments are nonexecutable text 
+ignored by the compiler, used to document code: single-line comments start with // and multi-line comments 
+are enclosed within /* ... */. Every executable C statement terminates with a semicolon (;), and C is strictly 
+case-sensitive. 

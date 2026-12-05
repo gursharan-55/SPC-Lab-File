@@ -1,0 +1,9 @@
+Experiment 24: Multiply Two Matrices Using Multi-Dimensional Arrays 
+
+Aim: 
+To create a C program that multiplies two matrices using multi-dimensional (2D) arrays.
+ 
+Theory:
+ Matrix multiplication of A (m × n) and B (n × p) produces a resultant matrix C (m × p) where each 
+entry is the dot product C[i][j] = ∑ A[i][k] * B[k][j]. This requires three nested for loops iterating over rows i, 
+columns j, and the shared inner dimension k.

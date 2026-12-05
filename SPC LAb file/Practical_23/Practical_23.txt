@@ -1,0 +1,9 @@
+Experiment 23: Find All Duplicate Elements in an Array of Integers 
+
+Aim:
+ To write a C program that identifies and displays all duplicate elements present in an integer array. 
+
+Theory: 
+Duplicate detection compares each element arr[i] against all subsequent elements arr[j] (where j > i) 
+using nested for loops. When a match arr[i] == arr[j] is found, the duplicate value is printed and break exits the 
+inner loop to avoid redundant printing.

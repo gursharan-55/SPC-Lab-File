@@ -1,0 +1,10 @@
+Experiment 26: Structure for Student Details Stored in an Array 
+
+Aim:
+ To implement a struct for storing student details, store multiple student records in an array of 
+structures, and display their information. 
+
+Theory:
+ A structure (struct) is a user-defined composite data type that groups variables of different data types 
+under a single name. An array of structures allows storing multiple records (such as students) in contiguous 
+memory, with individual fields accessed via the dot operator (s[i].name).

@@ -1,0 +1,19 @@
+Experiment 1: Install C Compiler (GCC/Code::Blocks), IDE Setup, Program Structure, 
+Preprocessors, Compilation Flow & "Hello, World!" 
+
+Aim:
+ To install the GCC C compiler and Code::Blocks IDE, understand the basic structure of a C program, 
+preprocessor directives, and compilation flow, and execute the first "Hello, World!" program. 
+
+Theory: 
+Installing GCC & Setting Up Code::Blocks IDE: Download codeblocks-mingw-setup.exe containing the 
+Code::Blocks IDE bundled with the MinGW GCC compiler. Run the installer with Full installation selected. Open 
+Code::Blocks, verify Settings → Compiler → GNU GCC Compiler → Toolchain executables → Auto-detect, 
+create a new empty file saved with .c extension, and press F9 to build and run. 
+
+Program Structure & Preprocessors:
+ A C program comprises: (a) Documentation Section (/* ... */), (b) 
+Preprocessor Directives starting with # such as #include <stdio.h> that include header declarations prior to 
+compilation, (c) int main() entry point enclosed in braces { }, and (d) return 0; exit statement. 
+Compilation Flow: Source (.c) → Preprocessor (.i expanded source) → Compiler (.s assembly code) → 
+Assembler (.o binary object file) → Linker (.exe executable linked with standard libraries).

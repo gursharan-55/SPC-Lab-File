@@ -1,0 +1,11 @@
+Experiment 8: Ternary Operator (Max of 3 Numbers) & Type Casting (int, float, char) 
+
+Aim: 
+To find the maximum of three numbers using the ternary operator and perform explicit type casting 
+between int, float, and char types. 
+
+Theory: 
+The conditional (ternary) operator condition ? expr1 : expr2 is a compact alternative to if-else and can 
+be nested to compare three values. Explicit type casting uses (type)expression to convert a value from one 
+data type to another—for example, converting an int to float to prevent integer division truncation, or 
+converting between ASCII integers and char. 

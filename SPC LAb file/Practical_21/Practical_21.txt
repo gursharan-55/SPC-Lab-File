@@ -1,0 +1,10 @@
+Experiment 21: Storage Classes — auto, static, register, and extern Variables 
+
+Aim:
+ To experiment with the four storage classes in C: auto, static, register, and extern. 
+
+Theory:
+ Storage classes define a variable's lifetime, scope, and default initial value. auto is the default for local 
+variables (stack memory, block lifetime); register hints to store the variable in a CPU register for fast access; 
+static preserves a local variable's value across multiple function calls; and extern references a global variable 
+defined elsewhere.
